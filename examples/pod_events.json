@@ -1,0 +1,22 @@
+[
+  {
+    "namespace": "demo",
+    "deployment": "payments",
+    "reason": "CrashLoopBackOff"
+  },
+  {
+    "namespace": "demo",
+    "deployment": "payments",
+    "reason": "CrashLoopBackOff"
+  },
+  {
+    "namespace": "demo",
+    "deployment": "payments",
+    "reason": "OOMKilled"
+  },
+  {
+    "namespace": "demo",
+    "deployment": "search",
+    "reason": "Started"
+  }
+]
